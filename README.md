@@ -1,7 +1,7 @@
 # 2026 Baqing *M*<sub>S</sub> 7.0 Earthquake: Source Rupture Model and Seismic Wavefield Animations
 
-[![Earthquake](https://img.shields.io/badge/Event-Baqing%20Earthquake-blue)](https://github.com/qiangshen1/XZBaqing_Eqsim)
 [![Date](https://img.shields.io/badge/Date-2026--10--22-lightgrey)](https://github.com/qiangshen1/XZBaqing_Eqsim)
+[![Earthquake](https://img.shields.io/badge/Event-Baqing%20Earthquake-blue)](https://github.com/qiangshen1/XZBaqing_Eqsim)
 [![Model](https://img.shields.io/badge/Model-SRF-orange)](Baqing-Spatial_hyb.srf)
 
 This repository shares a **finite-fault earthquake source rupture model** its **rupture-evolution animation**, and **simulated seismic wavefield animations** for the 22 October 2026 *M*<sub>S</sub> 7.0 Baqing earthquake in Xizang (Tibet), China. These materials are provided for scientific visualization and research communication related to physics-based earthquake ground-motion simulation.
